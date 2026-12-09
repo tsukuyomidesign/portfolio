@@ -25,7 +25,7 @@
  * Услуги (services) и этапы (process) устроены так же: одна запись = одна строка/колонка.
  * Цена услуги: price: 'От 5 000 ₽' или 'По запросу'.
  */
-window.TSUKUYOMI_DATA = {
+window.TSUKUYOMI_DATA = 
   telegram: 'https://t.me/tsukuyomidesign',
 
   works: 
@@ -56,7 +56,7 @@ window.TSUKUYOMI_DATA = {
       demo: false,
     },
     {
-    },title: 'LITENERGY',
+      title: 'LITENERGY',
       category: 'Лендинг',
       description: 'Лендинг с продуманным и выдержанным дизайном.',
       url: 'https://tsukuyomidesign.github.io/LITENERGY/',
