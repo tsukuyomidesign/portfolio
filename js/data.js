@@ -55,6 +55,14 @@ window.TSUKUYOMI_DATA = {
       image: 'project-02.jpg',
       demo: false,
     },
+    
+      title: 'LITENERGY',
+      category: 'Лендинг',
+      description: 'Лендинг с хорошей и продуманной концепцией и дизайном.',
+      image: 'project-04.jpg',
+      video: '',
+      url: 'https://tsukuyomidesign.github.io/LITENERGY/',
+      demo: false,
     {
     },
   ],
