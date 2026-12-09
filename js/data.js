@@ -28,7 +28,7 @@
 window.TSUKUYOMI_DATA = {
   telegram: 'https://t.me/tsukuyomidesign',
 
-  works: 
+  works: [
     {
       title: 'Coffeestar',
       category: 'Лендинг',
@@ -56,12 +56,7 @@ window.TSUKUYOMI_DATA = {
       demo: false,
     },
     {
-    },title: 'LITENERGY',
-      category: 'Лендинг',
-      description: 'Лендинг с продуманным и выдержанным дизайном.',
-      url: 'https://tsukuyomidesign.github.io/LITENERGY/',
-      image: 'project-04.jpg',
-      demo: false,
+    },
   ],
 
   services: [
