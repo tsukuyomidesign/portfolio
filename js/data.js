@@ -62,7 +62,6 @@ window.TSUKUYOMI_DATA = {
       url: 'https://tsukuyomidesign.github.io/LITENERGY/',
       image: 'project-04.jpg',
       demo: false,
-  ],
 
   services: [
     { title: 'Разработка сайтов', description: 'Сайт под задачу: от структуры и дизайна до запуска.', price: 'По запросу' },
