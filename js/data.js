@@ -28,7 +28,7 @@
 window.TSUKUYOMI_DATA = {
   telegram: 'https://t.me/tsukuyomidesign',
 
-  works: [
+  works: 
     {
       title: 'Coffeestar',
       category: 'Лендинг',
