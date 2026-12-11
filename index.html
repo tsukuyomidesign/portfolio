@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TSUKUYOMI — Independent Digital Creator</title>
+  <meta name="description" content="TSUKUYOMI — Independent Digital Creator. Веб-разработка, UI/UX-дизайн и цифровые продукты.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23000%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276.5%27 fill=%27%23000%27 stroke=%27%23f4f4f2%27 stroke-width=%271.6%27/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    (function () {
+      var r = document.documentElement;
+      try {
+        var force = /[?&]logo\b/.test(location.search);
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!reduced && (force || !sessionStorage.getItem('tsuLogo'))) r.classList.add('logo-intro');
+      } catch (e) { /* без интро */ }
+    })();
+  </script>
+</head>
+<body>
+
+  <div class="logo-intro-layer" id="logoIntro" aria-hidden="true"></div>
+
+  <div class="space" id="space" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <a class="nav__brand" href="#top" aria-label="TSUKUYOMI — на главную">
+      <svg class="nav__logo" viewBox="390 155 600 415" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="tsuSilver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#dfe2e7"/><stop offset="1" stop-color="#aeb3bb"/></linearGradient></defs>
+        <path id="tsuCrescent" fill="url(#tsuSilver)" d="M822 303C860 275 885 245 868 228C840 215 780 225 720 252C600 305 500 380 452 468C480 475 540 465 572 452C530 480 450 505 410 492C385 482 392 440 440 385C530 285 680 195 820 168C880 156 935 160 927 195C915 235 870 275 822 303Z"/>
+        <path id="tsuStar" fill="url(#tsuSilver)" d="M634 390C647 387 699 379 717 376C734 372 732 371 737 368C742 365 744 361 747 358C749 354 750 353 751 349C751 344 752 337 750 330C748 322 744 315 739 304C733 293 719 270 715 264L664 181L727 260C731 266 746 286 756 297C765 307 771 315 782 324C792 333 806 344 819 351C831 358 847 362 859 366C870 369 867 369 886 371C905 372 958 375 973 376C965 377 939 381 925 384C910 386 895 390 887 393C878 395 877 396 873 400C868 403 863 410 862 416C860 422 860 427 863 436C865 444 864 447 875 468C885 488 919 542 928 557C920 548 898 522 885 506C871 490 859 472 849 461C838 449 831 442 822 435C812 427 802 421 794 416C785 411 777 407 769 405C760 402 758 401 745 399C731 396 704 393 686 392C667 390 642 390 634 390Z"/>
+      </svg>
+    </a>
+    <nav class="nav__links" id="menu" aria-label="Основная навигация">
+      <a href="#works">Работы</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="btn btn--small" href="https://t.me/tsukuyomidesign" target="_blank" rel="noopener">Telegram</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню"><span></span><span></span></button>
+  </header>
+
+  <nav class="dock" aria-label="Навигация по разделам">
+    <span class="dock__indicator" aria-hidden="true"></span>
+    <a href="#works">Работы</a>
+    <a href="#services">Услуги</a>
+    <a href="#process">Процесс</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <div class="hero__meta">
+          <p class="hero__sub">Creating digital experiences.</p>
+          <p class="hero__caption">Development · Design · Digital</p>
+        </div>
+        <h1 class="hero__title" id="heroTitle" aria-label="TSUKUYOMI">TSUKUYOMI</h1>
+      </div>
+    </section>
+
+    <section class="section works" id="works" aria-labelledby="worksTitle">
+      <div class="wrap">
+        <h2 class="section__title" id="worksTitle" data-reveal="line"><span class="line-inner">Мои работы</span></h2>
+        <ul class="works__grid" id="worksGrid"></ul>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="servicesTitle">
+      <div class="wrap">
+        <h2 class="section__title" id="servicesTitle" data-reveal="line"><span class="line-inner">Услуги</span></h2>
+        <ul class="services__list" id="servicesList"></ul>
+      </div>
+    </section>
+
+    <section class="section process" id="process" aria-labelledby="processTitle">
+      <div class="wrap">
+        <h2 class="section__title" id="processTitle" data-reveal="line"><span class="line-inner">Как я работаю</span></h2>
+        <ol class="process__list" id="processList"></ol>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <h2 class="contact__title" id="contactTitle" data-reveal="line"><span class="line-inner">ЕСТЬ ПРОЕКТ?</span></h2>
+      <p class="contact__text" data-reveal style="--d:3">Давай создадим что-нибудь интересное.</p>
+      <a class="btn btn--large" data-reveal style="--d:4" href="https://t.me/tsukuyomidesign" target="_blank" rel="noopener">Написать в Telegram</a>
+      <p class="contact__foot">© <span id="year">2026</span> TSUKUYOMI · Independent Digital Creator</p>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="js/quality.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="js/logo.js" defer></script>
+  <script src="js/input.js" defer></script>
+  <script src="js/scene.js" defer></script>
+  <script src="js/objects.js" defer></script>
+  <script src="js/interaction.js" defer></script>
+  <script src="js/eclipse.js" defer></script>
+  <script src="js/hud.js" defer></script>
+  <script src="js/cards.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
