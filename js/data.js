@@ -81,10 +81,10 @@ window.TSUKUYOMI_DATA = {
      url: 'https://tsukuyomidesign.github.io/NEXUS/',
      demo: false,
    },
-  {
+    {
       title: 'TORNADO',
      category: 'Веб-разработка',           
-      description: 'Одна-две строки о задаче и результате.',
+      description: 'Лендинг TORNADOENERGY.',
       image: 'project-07.jpg',               
       video: '',              
       url: 'https://tsukuyomidesign.github.io/TORNADO/',            
